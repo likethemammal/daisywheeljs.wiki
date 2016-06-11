@@ -1,5 +1,9 @@
 These instructions cover connecting a variety of gamepad controllers to a Windows 7, 8, 8.1, and 10 machine.
 
+### Dualshock 4 (Playstation 4)
+
+Connecting a DS4 to Windows 10 is pretty straightforward. Basically involves connecting the device through bluetooth and then forcing the controller to pair to the PC. [How-to-geek breaks down the whole process](http://www.howtogeek.com/240152/how-to-use-a-playstation-4s-dualshock-4-controller-for-pc-gaming/) and any issues that might be ran into.
+
 ### Dualshock 3 (Playstation 3)
 
 Try installing Xinput. [Here's a tutorial](http://forums.pcsx2.net/Thread-XInput-Wrapper-for-DS3-and-Play-com-USB-Dual-DS2-Controller), with more specific details (to connect bluetooth) on [this page](http://forums.pcsx2.net/Thread-XInput-Wrapper-for-DS3-and-Play-com-USB-Dual-DS2-Controller?pid=334141#pid334141).
