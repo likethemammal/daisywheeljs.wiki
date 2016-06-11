@@ -6,6 +6,8 @@ In general, the [Archlinux Gamepad Wiki](https://wiki.archlinux.org/index.php/Ga
 
 The `ds4drv` project is a great solution for connecting a DS4 to Linux. It requires Python and the usage of 'pip', Python's package manager. The installation instructions are well documented [in the repo](https://github.com/chrippa/ds4drv).
 
+On certain versions of Ubuntu, a `Errno 22` error is thrown. [This thread](https://github.com/chrippa/ds4drv/issues/66#issuecomment-189875102) details a workaround.
+
 ### Dualshock 3 / Sixaxis (Playstation 3)
 
 There are [community instructions](https://help.ubuntu.com/community/Sixaxis) for using Sixaxis and Dualshock 3 controllers with Linux, wired or through bluetooth.
