@@ -13,7 +13,7 @@ Try installing Xinput. [Here's a tutorial](http://forums.pcsx2.net/Thread-XInput
 
 ### Xbox 360
 
-For all recent versions of Windows, the Xbox 360 is "Plug and Play". It should just work out of the box.
+For all recent versions of Windows, the Xbox 360 controller is "Plug and Play". It should just work out of the box.
 
 If it doesn't automatically work, try installing the [official drivers](https://www.microsoft.com/hardware/en-us/d/xbox-360-controller-for-windows)
 
