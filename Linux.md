@@ -37,8 +37,10 @@ sudo ./wii-u-gc-adapter
 evtest
 ```
 
+##### Giving access to the browser
 By default, the root user is the only one allowed to access the device. Your current user needs access so the browser can read from the controller. Follow the instructions on this [Archlinux Wiki page](https://wiki.archlinux.org/index.php/Gamepad#Nintendo_Gamecube_Controller) to do that.
 
+##### Disabling joystick controlling the mouse
 Also by default, joysticks in Linux take control of the mouse. Disable this by following the instructions on these pages:
 * [Disable Joystick From Controlling Mouse, Archlinux Wiki](https://wiki.archlinux.org/index.php/Gamepad#Disable_Joystick_From_Controlling_Mouse)
 * [Stop joystick controlling mouse, Archlinux Forums](https://bbs.archlinux.org/viewtopic.php?id=119421)
