@@ -6,6 +6,18 @@ The links below provide instructions for connecting a variety of common gamepad 
 
 [Windows](https://github.com/likethemammal/daisywheeljs/wiki/Windows)
 
-[OSX]()
+[Linux](https://github.com/likethemammal/daisywheeljs/wiki/Linux)
 
-[Linux]()
+
+#### Troubleshooting:
+
+If after connecting the gamepad to your OS you're still having problems try these:
+
+Why isn't my gamepad showing up?
+
+* Check that the controller battery isn't too low.
+* Press some buttons. On some devices, only certain buttons will wake up the gamepad API (the face buttons on PS3 controllers, for instance)
+* Close other apps that may be using the gamepad
+* Restart your web browser
+
+If the [HTML5 Gamepad Tester](http://html5gamepad.com/) site is working, then DaisywheelJS should work. [Make an issue](https://github.com/likethemammal/daisywheeljs/issues/new) if you ran into any undocumented problems.
