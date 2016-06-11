@@ -2,7 +2,9 @@ These instructions cover connecting a variety of gamepad controllers to a Window
 
 ### Dualshock 3 (Playstation 3)
 
-Try installing Xinput. [Here's a tutorial](http://forums.pcsx2.net/Thread-XInput-Wrapper-for-DS3-and-Play-com-USB-Dual-DS2-Controller), with more specific details (to connect bluetooth) on [this page](http://forums.pcsx2.net/Thread-XInput-Wrapper-for-DS3-and-Play-com-USB-Dual-DS2-Controller?pid=334141#pid334141). [MotioninJoy](http://emulation-general.wikia.com/wiki/MotioninJoy) is also an option, but it's interface is awful, and could be virus-prone.
+Try installing Xinput. [Here's a tutorial](http://forums.pcsx2.net/Thread-XInput-Wrapper-for-DS3-and-Play-com-USB-Dual-DS2-Controller), with more specific details (to connect bluetooth) on [this page](http://forums.pcsx2.net/Thread-XInput-Wrapper-for-DS3-and-Play-com-USB-Dual-DS2-Controller?pid=334141#pid334141).
+
+[MotioninJoy](http://emulation-general.wikia.com/wiki/MotioninJoy) is also an option, but it's interface is awful, and could be virus-prone.
 
 
 ### Xbox 360
