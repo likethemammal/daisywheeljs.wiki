@@ -13,6 +13,16 @@ The links below provide instructions for connecting a variety of common gamepad 
 
 [Android](https://github.com/likethemammal/daisywheeljs/wiki/Android)
 
+#### Supported controllers
+
+Controller support varies from OS to OS, so be sure to check out the specific Wiki page for your operating system. Below is a list of supported controllers.
+
+ * Dualshock 4
+ * Dualshock 3
+ * Xbox 360
+ * Gamecube
+ * Nvidia Shield Controller
+
 ### Troubleshooting
 
 If after connecting the gamepad to your OS you're still having problems try these:
