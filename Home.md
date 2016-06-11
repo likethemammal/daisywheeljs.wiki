@@ -1,6 +1,7 @@
-Welcome to the DaisywheelJS wiki!
+## DaisywheelJS
 
-#### Connecting a gamepad:
+
+### Connecting a gamepad
 
 The links below provide instructions for connecting a variety of common gamepad controllers to the major operating systems. If you have trouble trying to connect on your own, these pages should be helpful.
 
@@ -8,8 +9,9 @@ The links below provide instructions for connecting a variety of common gamepad 
 
 [Linux](https://github.com/likethemammal/daisywheeljs/wiki/Linux)
 
+**OSX**  *coming soon..*
 
-#### Troubleshooting:
+### Troubleshooting
 
 If after connecting the gamepad to your OS you're still having problems try these:
 
@@ -20,4 +22,4 @@ Why isn't my gamepad showing up?
 * Close other apps that may be using the gamepad
 * Restart your web browser
 
-If the [HTML5 Gamepad Tester](http://html5gamepad.com/) site is working, then DaisywheelJS should work. [Make an issue](https://github.com/likethemammal/daisywheeljs/issues/new) if you ran into any undocumented problems.
+If the [HTML5 Gamepad Tester](http://html5gamepad.com/) site is seeing the controller, then DaisywheelJS should work. [Make an issue](https://github.com/likethemammal/daisywheeljs/issues/new) if you run into any undocumented problems.
