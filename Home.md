@@ -19,6 +19,7 @@ Controller support varies from OS to OS, so be sure to check out the specific Wi
 
  * Dualshock 4
  * Dualshock 3
+ * Sixaxis
  * Xbox 360
  * Gamecube
  * Nvidia Shield Controller
