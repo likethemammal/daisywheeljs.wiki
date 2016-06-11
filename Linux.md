@@ -2,6 +2,10 @@ These instructions cover connecting gamepads to the Linux operating system. Thes
 
 In general, the [Archlinux Gamepad Wiki](https://wiki.archlinux.org/index.php/Gamepad) does a good job of documenting installation instructions. If those instructions don't work, try the ones below.
 
+### Dualshock 4 (Playstation 4)
+
+The `ds4drv` project is a great solution for connecting a DS4 to Linux. It requires Python and the usage of 'pip', Python's package manager. The installation instructions are well documented [in the repo](https://github.com/chrippa/ds4drv).
+
 ### Dualshock 3 / Sixaxis (Playstation 3)
 
 There are [community instructions](https://help.ubuntu.com/community/Sixaxis) for using Sixaxis and Dualshock 3 controllers with Linux, wired or through bluetooth.
