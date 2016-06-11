@@ -16,7 +16,7 @@ There are [community instructions](https://help.ubuntu.com/community/Sixaxis) fo
 
 ### Gamecube
 
-These instructions assume usage of the Official Wii-U Gamecube controller, other Gamecube (GC) controllers should work.
+These instructions assume usage of the Official Wii-U Gamecube controller, other Gamecube (GC) controllers should work though.
 
 `wii-u-gc-adapter` is a repo, found [here](https://github.com/ToadKing/wii-u-gc-adapter), written in C that allows Linux to connect to official GC controllers. The instructions aren't as explicit as they suggest so following the steps below exactly should get it working.
 
@@ -37,7 +37,7 @@ make
 //Run the binary
 sudo ./wii-u-gc-adapter
 
-//Gamepad should be available now! Test with 'evtest'
+//Controller should be usable now! Test with 'evtest'
 evtest
 ```
 
