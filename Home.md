@@ -11,6 +11,8 @@ The links below provide instructions for connecting a variety of common gamepad 
 
 **OSX**  *coming soon..*
 
+[Android](https://github.com/likethemammal/daisywheeljs/wiki/Android)
+
 ### Troubleshooting
 
 If after connecting the gamepad to your OS you're still having problems try these:
